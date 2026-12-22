@@ -1,0 +1,25 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Salamtea Backend — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Web framework / ASGI server ──────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+gunicorn==20.1.0
+
+# ── Database / ORM / migrations ──────────────────────────────────────────────
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.11.1
+
+# ── Data validation ──────────────────────────────────────────────────────────
+pydantic[email]==2.10.3
+
+# ── Environment variables ───────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── HTTP client (for webhook integrations and tests) ────────────────────────
+httpx==0.28.1
+
+# ── Development / testing ───────────────────────────────────────────────────
+pytest==8.3.4
